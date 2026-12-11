@@ -9,11 +9,21 @@ To write a program to find the LU Decomposition of a matrix.
 
 ## Algorithm
 ```
-Start the program
-Import the necessary libraries(numpy,scipy.linalg)
-Define the matrix using numpy
-Use lu(),lu_solve(),lu_factor() to get the solutions
-End the program
+
+1. Start the program.
+2. Import the `os` and `numpy` libraries.
+3. Set the OpenBLAS thread count to 1.
+4. Import the `lu` function from the `scipy.linalg` library.
+5. Get the input matrix A from the user.
+6. Apply the LU decomposition function to matrix A.
+7. Obtain the three matrices P, L and U, where:
+   - P represents the permutation matrix.
+   - L represents the lower triangular matrix.
+   - U represents the upper triangular matrix.
+8. Display the lower triangular matrix L.
+9. Display the upper triangular matrix U.
+10. Stop the program.
+
 ```
 ## Program:
 (i) To find the L and U matrix
